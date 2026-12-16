@@ -1,4 +1,4 @@
-import type { ComponentFixture } from '@angular/core/testing';
+﻿import type { ComponentFixture } from '@angular/core/testing';
 import { TestBed } from '@angular/core/testing';
 
 import { HomePage } from './home.page';
@@ -17,3 +17,4 @@ describe('HomePage', () => {
     expect(component).toBeTruthy();
   });
 });
+
